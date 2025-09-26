@@ -43,7 +43,7 @@ function getBooks(res, query) {
 
   if (query.titre) {
     filteredBooks = filteredBooks.filter((b) =>
-      b.titre.toLowerCase().includes(query.titre.toLowerCase())
+      b.titre.toLowerCase().includes(query.titre.toLowerCase)
     );
   }
 
